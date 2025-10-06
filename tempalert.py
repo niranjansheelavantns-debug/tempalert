@@ -5,3 +5,6 @@ elif a<=24:
     print("NORMAL!!")
 else:
     print("HOT!!")
+
+f=a*(9/5)+32
+print("temprature in fahrenheit is:",f)
